@@ -16,6 +16,6 @@ jobs:
       # Uses a PAT rather than GITHUB_TOKEN: tags pushed with GITHUB_TOKEN don't
       # trigger other workflows, and release.yml needs to run on the new tag.
       - name: Create / update release PR, or tag + publish a GitHub Release
-        uses: googleapis/release-please-action@v4
+        uses: googleapis/release-please-action@v5
         with:
           token: ${{ secrets.RELEASE_PLEASE_TOKEN }}
